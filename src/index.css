@@ -1,0 +1,158 @@
+.button {
+  background-color: #ff922b;
+  color: #343a40;
+  padding: 0.8rem 1.2rem;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background-color: #fd7e14;
+}
+
+/* Styles the list item as a 3-column grid */
+li {
+  display: grid;
+  grid-template-columns: 4.8rem 1fr auto;
+  align-items: center;
+  column-gap: 1.6rem;
+  padding: 1.2rem;
+  border-radius: 7px;
+  transition: 0.5s;
+}
+
+/* Hover effect for the whole row */
+li:hover {
+  background-color: #fff4e6;
+}
+
+/* Makes the avatar perfectly round */
+li img {
+  border-radius: 50%;
+  width: 100%;
+  grid-row: span 2;
+}
+
+li h3 {
+  grid-row: 1;
+  grid-column: 2;
+}
+
+li p {
+  grid-row: 2;
+  grid-column: 2;
+}
+
+li .button {
+  grid-row: span 2;
+  grid-column: 3;
+}
+
+/* Utility classes for the balance text colors */
+.red {
+  color: #e03131;
+}
+
+.green {
+  color: #66a80f;
+}
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.form-add-friend {
+  background-color: #fff4e6;
+  border-radius: 7px;
+  padding: 1.2rem;
+  margin-bottom: 1.6rem;
+
+  /* This grid relies on the React Fragment in your InputField */
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.form-add-friend label {
+  font-weight: 500;
+}
+
+.form-add-friend input {
+  font-family: inherit;
+  color: inherit;
+  padding: 0.6rem;
+  border: 1px solid #ffe8cc;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.form-add-friend input:focus {
+  outline: none;
+  border: 1px solid #ff922b;
+}
+
+/* Forces the button to align to the right side of the grid */
+.form-add-friend .button {
+  grid-column: 2;
+}
+/* Centers the whole application on the screen and sets up a 2-column grid */
+.app {
+  min-height: 66vh;
+  display: grid;
+  grid-template-columns: 34rem 44rem;
+  column-gap: 4rem;
+  align-items: start;
+  margin: 4rem auto;
+  width: max-content;
+}
+
+/* Spaces out the FriendsList, the Form, and the Button cleanly */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  .sidebar {
+    /* ... your existing flex properties ... */
+    align-items: flex-end; /* This pushes the button to the right */
+  }
+}
+.form-split-bill {
+  background-color: #fdf2e9;
+  padding: 3.2rem 4rem;
+  border-radius: 7px;
+
+  /* This matches the grid setup you have in your FormAddFriend */
+  display: grid;
+  grid-template-columns: 1fr 12rem;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.form-split-bill h2 {
+  grid-column: 1 / -1; /* Makes the title span across both columns */
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+  margin-bottom: 1.6rem;
+}
+
+.form-split-bill input,
+.form-split-bill select {
+  font-family: inherit;
+  color: inherit;
+  border: 1px solid #ffe8cc;
+  padding: 0.8rem;
+  text-align: center;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.form-split-bill input:focus,
+.form-split-bill select:focus {
+  outline: none;
+  border: 1px solid #ff922b;
+}
